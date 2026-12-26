@@ -10,6 +10,7 @@ Android uygulamaları, ESP32 ile ev ve araç otomasyonu üzerine kendi ihtiyaçl
 | [Reklam Kalkanı](https://github.com/theperfectstrom/reklam-kalkani) | Root gerektirmeyen, hafif, DNS tabanlı reklam engelleyici | [APK](https://github.com/theperfectstrom/reklam-kalkani/releases/latest) |
 | [66](https://github.com/theperfectstrom/elektron-66) | Türk usulü Altmışaltı kart oyunu, internetsiz | [APK](https://github.com/theperfectstrom/elektron-66/releases/latest) |
 | [Pişti](https://github.com/theperfectstrom/elektron-pisti) | Türk usulü Pişti kart oyunu, internetsiz | [APK](https://github.com/theperfectstrom/elektron-pisti/releases/latest) |
+| [Yeelight Kontrol](https://github.com/theperfectstrom/yeelight-kontrol) | Yeelight ve Xiaomi Mi akıllı ampuller için reklamsız yerel kontrol: renk, sahneler, zamanlayıcı, müzik ve ekran modu. Android + Windows | [İndir](https://github.com/theperfectstrom/yeelight-kontrol/releases/latest) |
 | [Mama Saati](https://github.com/theperfectstrom/mama-saati) | Ailece evcil hayvan mama takibi: biri "mama verildi" deyince herkes anında görür, ortak mama saatleri, hatırlatma ve geçmiş. Android + Firebase | Kaynak kod |
 | [Spring Kapı](https://github.com/theperfectstrom/spring-kapi) | Telefon yaklaşınca aracın kapısını açan ESP32-C3 + Android sistemi *(devam ediyor)* | — |
 
@@ -18,7 +19,6 @@ Android uygulamaları, ESP32 ile ev ve araç otomasyonu üzerine kendi ihtiyaçl
 Kaynak kodu şimdilik kapalı olan, kendi evim ve ailem için kullandığım işler:
 
 - **Bahçe Takip:** pille çalışan ESP32 sensör ve kamera modülleri; toprak nemi, sıcaklık, pil durumu ve bitki fotoğrafları. Android uygulaması, uzaktan erişim için Cloudflare Worker, kablosuz yazılım güncelleme.
-- **Yeelight Kontrol:** akıllı ampuller için sade bir Android uygulaması ve Windows paneli; müzik ve ekran rengine uyan modlar.
 - **Beko Radyo:** eski bir müzik setini, CD bölmesine yerleştirilen eski bir Android telefonla internet radyosuna çevirdim. Fiş takılınca kendiliğinden açılıp Bluetooth'a bağlanıyor ve radyoyu başlatıyor.
 - **Radyoland:** HLS radyo yayınları için Android oynatıcı ve PC sayfası.
 - **Klavye Aracı:** Windows'ta medya tuşları, Caps/Num Lock bildirimi, Pause tuşuyla uyku.
