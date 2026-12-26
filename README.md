@@ -17,6 +17,7 @@ Android uygulamaları, ESP32 ile ev ve araç otomasyonu üzerine kendi ihtiyaçl
 
 Kaynak kodu şimdilik kapalı olan, kendi evim ve ailem için kullandığım işler:
 
+- **Spring Kapı** *(devam ediyor)*: telefon araca yaklaşınca kapıyı açan, uzaklaşınca kilitleyen ESP32-C3 + Android sistemi.
 - **Bahçe Takip:** pille çalışan ESP32 sensör ve kamera modülleri; toprak nemi, sıcaklık, pil durumu ve bitki fotoğrafları. Android uygulaması, uzaktan erişim için Cloudflare Worker, kablosuz yazılım güncelleme.
 - **Beko Radyo:** eski bir müzik setini, CD bölmesine yerleştirilen eski bir Android telefonla internet radyosuna çevirdim. Fiş takılınca kendiliğinden açılıp Bluetooth'a bağlanıyor ve radyoyu başlatıyor.
 - **Radyoland:** HLS radyo yayınları için Android oynatıcı ve PC sayfası.
