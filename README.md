@@ -12,6 +12,17 @@ Android uygulamaları, ESP32 ile ev ve araç otomasyonu üzerine kendi ihtiyaçl
 | [Pişti](https://github.com/theperfectstrom/elektron-pisti) | Türk usulü Pişti kart oyunu, internetsiz | [APK](https://github.com/theperfectstrom/elektron-pisti/releases/latest) |
 | [Spring Kapı](https://github.com/theperfectstrom/spring-kapi) | Telefon yaklaşınca aracın kapısını açan ESP32-C3 + Android sistemi *(devam ediyor)* | — |
 
+## Üzerinde çalıştığım diğer projeler
+
+Kaynak kodu şimdilik kapalı olan, kendi evim ve ailem için kullandığım işler:
+
+- **Bahçe Takip:** pille çalışan ESP32 sensör ve kamera modülleri; toprak nemi, sıcaklık, pil durumu ve bitki fotoğrafları. Android uygulaması, uzaktan erişim için Cloudflare Worker, kablosuz yazılım güncelleme.
+- **Yeelight Kontrol:** akıllı ampuller için sade bir Android uygulaması ve Windows paneli; müzik ve ekran rengine uyan modlar.
+- **Mama Saati:** kediler için mama saati hatırlatıcısı.
+- **Beko Radyo:** eski bir müzik setini, CD bölmesine yerleştirilen eski bir Android telefonla internet radyosuna çevirdim. Fiş takılınca kendiliğinden açılıp Bluetooth'a bağlanıyor ve radyoyu başlatıyor.
+- **Radyoland:** HLS radyo yayınları için Android oynatıcı ve PC sayfası.
+- **Klavye Aracı:** Windows'ta medya tuşları, Caps/Num Lock bildirimi, Pause tuşuyla uyku.
+
 ## Kullandıklarım
 
 Kotlin · Jetpack Compose · Java · Python · C++ · ESP32 / ESP32-C3 · Bluetooth LE
