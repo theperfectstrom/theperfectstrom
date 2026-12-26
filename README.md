@@ -12,7 +12,6 @@ Android uygulamaları, ESP32 ile ev ve araç otomasyonu üzerine kendi ihtiyaçl
 | [Pişti](https://github.com/theperfectstrom/elektron-pisti) | Türk usulü Pişti kart oyunu, internetsiz | [APK](https://github.com/theperfectstrom/elektron-pisti/releases/latest) |
 | [Yeelight Kontrol](https://github.com/theperfectstrom/yeelight-kontrol) | Yeelight ve Xiaomi Mi akıllı ampuller için reklamsız yerel kontrol: renk, sahneler, zamanlayıcı, müzik ve ekran modu. Android + Windows | [İndir](https://github.com/theperfectstrom/yeelight-kontrol/releases/latest) |
 | [Mama Saati](https://github.com/theperfectstrom/mama-saati) | Ailece evcil hayvan mama takibi: biri "mama verildi" deyince herkes anında görür, ortak mama saatleri, hatırlatma ve geçmiş. Android + Firebase | Kaynak kod |
-| [Spring Kapı](https://github.com/theperfectstrom/spring-kapi) | Telefon yaklaşınca aracın kapısını açan ESP32-C3 + Android sistemi *(devam ediyor)* | — |
 
 ## Üzerinde çalıştığım diğer projeler
 
